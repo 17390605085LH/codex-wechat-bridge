@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src/**/*.ts"],
+  "references": [
+    { "path": "../../packages/shared" },
+    { "path": "../../packages/bridge-core" },
+    { "path": "../../packages/wechat-ilink-adapter" },
+    { "path": "../../packages/engine-codex-desktop" },
+    { "path": "../../packages/engine-openai-responses" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@cwb/bridge-daemon",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/main.js",
+  "types": "./dist/main.d.ts",
+  "dependencies": {
+    "@cwb/shared": "0.1.0",
+    "@cwb/bridge-core": "0.1.0",
+    "@cwb/wechat-ilink-adapter": "0.1.0",
+    "@cwb/engine-codex-desktop": "0.1.0",
+    "@cwb/engine-openai-responses": "0.1.0"
+  }
+}

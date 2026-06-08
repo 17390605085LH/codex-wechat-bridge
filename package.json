@@ -1,0 +1,35 @@
+{
+  "name": "codex-wechat-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc -b --force",
+    "clean": "tsc -b --clean",
+    "typecheck": "tsc -b --pretty false",
+    "pretest": "npm run build",
+    "test": "node --import tsx --test test/**/*.test.ts",
+    "daemon:dev": "tsx apps/bridge-daemon/src/main.ts",
+    "wechat:login": "tsx apps/bridge-daemon/src/cli.ts wechat login",
+    "wechat:serve": "tsx apps/bridge-daemon/src/cli.ts wechat serve"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.0.0",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "qrcode": "^1.5.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}

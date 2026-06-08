@@ -1,0 +1,11 @@
+{
+  "name": "@cwb/engine-codex-desktop",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@cwb/shared": "0.1.0",
+    "@cwb/bridge-core": "0.1.0"
+  }
+}

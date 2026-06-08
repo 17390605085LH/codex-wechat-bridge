@@ -1,0 +1,11 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/wechat-ilink-adapter" },
+    { "path": "./packages/bridge-core" },
+    { "path": "./packages/engine-codex-desktop" },
+    { "path": "./packages/engine-openai-responses" },
+    { "path": "./apps/bridge-daemon" }
+  ]
+}
